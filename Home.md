@@ -1,5 +1,3 @@
-Welcome to the CalRent wiki!
-
 # Software Modeling
 
 ## Modeling business processes
